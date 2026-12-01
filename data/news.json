@@ -1,6 +1,114 @@
 [
   {
     "source": "arXiv",
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35062"
+  },
+  {
+    "source": "arXiv",
+    "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35069"
+  },
+  {
+    "source": "arXiv",
+    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35150"
+  },
+  {
+    "source": "arXiv",
+    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35156"
+  },
+  {
+    "source": "arXiv",
+    "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35158"
+  },
+  {
+    "source": "arXiv",
+    "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35160"
+  },
+  {
+    "source": "arXiv",
+    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35183"
+  },
+  {
+    "source": "arXiv",
+    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35187"
+  },
+  {
+    "source": "arXiv",
+    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35233"
+  },
+  {
+    "source": "arXiv",
+    "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2611.35247"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "date": "Mon, 30 Nov 2026 22:15:02 GMT",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "date": "Mon, 30 Nov 2026 16:17:39 GMT",
+    "url": "https://huggingface.co/blog/allenai/olmicro"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "date": "Mon, 30 Nov 2026 13:56:10 GMT",
+    "url": "https://huggingface.co/blog/nvidia/autofa"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Edge AI in wonderland",
+    "date": "Mon, 30 Nov 2026 11:16:32 GMT",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/netomi-2026"
+  },
+  {
+    "source": "OpenAI",
+    "title": "People must remain in control of the future",
+    "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+  },
+  {
+    "source": "arXiv",
     "title": "Context Scaling: A New Frontier of AI Scaling",
     "date": "Fri, 27 Nov 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.33160"
@@ -1090,113 +1198,5 @@
     "title": "Agent Harness Awareness: Turning Verified Telemetry into Operational Control for Tool-Using Agents",
     "date": "Thu, 05 Nov 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.05391"
-  },
-  {
-    "source": "arXiv",
-    "title": "Uncertainty-Aware Resource Orchestration for Agentic AI Systems",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05392"
-  },
-  {
-    "source": "arXiv",
-    "title": "Challenge-Aware Knowledge Recruitment with Meta-Agent Supervision for Medical Multi-Agent Reasoning",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05393"
-  },
-  {
-    "source": "arXiv",
-    "title": "A Feasibility Condition for Confidence-Gated Tiered LLM Inference",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05394"
-  },
-  {
-    "source": "arXiv",
-    "title": "Towards Robust Long-Lived Agents: Benchmarking Experience Lifecycles in Evolving Environments",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05450"
-  },
-  {
-    "source": "arXiv",
-    "title": "Can Large Language Models Review the Scientific Literature? A Test Against a 102-Article Benchmark",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05459"
-  },
-  {
-    "source": "arXiv",
-    "title": "SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05512"
-  },
-  {
-    "source": "arXiv",
-    "title": "MA-SafeDiffuser: Safe Multi-Agent Planning with Diffusion Probabilistic Models",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05524"
-  },
-  {
-    "source": "arXiv",
-    "title": "Towards Efficient Whole Page Ranking with One-Pass Inference",
-    "date": "Thu, 05 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.05542"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Setting a new standard for responsible AI infrastructure",
-    "date": "Thu, 05 Nov 2026 02:00:00 GMT",
-    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Flipsnack grows product signups with conversion optimization",
-    "date": "Thu, 05 Nov 2026 00:45:15 GMT",
-    "url": "https://openai.com/ads/customers/flipsnack"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Franklin Templeton uses OpenAI to support investment research",
-    "date": "Thu, 05 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/franklin-templeton"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-    "date": "Thu, 05 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/phonon-tts"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-    "date": "Wed, 04 Nov 2026 17:50:10 GMT",
-    "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"
-  },
-  {
-    "source": "OpenAI",
-    "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-    "date": "Wed, 04 Nov 2026 14:30:00 GMT",
-    "url": "https://openai.com/index/openai-to-acquire-pierre"
-  },
-  {
-    "source": "OpenAI",
-    "title": "A thousand fewer paths to root",
-    "date": "Wed, 04 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/a-thousand-fewer-paths-to-root"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-    "date": "Wed, 04 Nov 2026 07:00:00 GMT",
-    "url": "https://openai.com/index/daybreak-red-aws-govcloud"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Introducing Images 2.6",
-    "date": "Wed, 04 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/introducing-images-2-6"
-  },
-  {
-    "source": "OpenAI",
-    "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-    "date": "Wed, 04 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/devrev-enterprise-self-service"
   }
 ]
