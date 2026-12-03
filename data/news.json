@@ -1,6 +1,108 @@
 [
   {
     "source": "HuggingFace",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "date": "Thu, 03 Dec 2026 15:55:32 GMT",
+    "url": "https://huggingface.co/blog/allenai/molmo3"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "date": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/intuit"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How we measure alignment",
+    "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/how-we-measure-alignment"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/pillsbury"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "date": "Thu, 03 Dec 2026 05:01:31 GMT",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+  },
+  {
+    "source": "arXiv",
+    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02471"
+  },
+  {
+    "source": "arXiv",
+    "title": "A possible path towards intelligence",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02533"
+  },
+  {
+    "source": "arXiv",
+    "title": "Language models as blind estimators of real-world health data",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02538"
+  },
+  {
+    "source": "arXiv",
+    "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02543"
+  },
+  {
+    "source": "arXiv",
+    "title": "Multimodal AI Detection In Two Words",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02621"
+  },
+  {
+    "source": "arXiv",
+    "title": "Detecting Abliteration as a Projection of the Base Weights",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02704"
+  },
+  {
+    "source": "arXiv",
+    "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02712"
+  },
+  {
+    "source": "arXiv",
+    "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02720"
+  },
+  {
+    "source": "arXiv",
+    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02741"
+  },
+  {
+    "source": "arXiv",
+    "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02743"
+  },
+  {
+    "source": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest"
+  },
+  {
+    "source": "HuggingFace",
     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
     "date": "Wed, 02 Dec 2026 15:59:23 GMT",
     "url": "https://huggingface.co/blog/allenai/molmoweb2"
@@ -13,9 +115,39 @@
   },
   {
     "source": "OpenAI",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "date": "Wed, 02 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  },
+  {
+    "source": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "date": "Wed, 02 Dec 2026 01:05:00 GMT",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  {
+    "source": "OpenAI",
     "title": "Bringing dots to more people in ChatGPT",
     "date": "Wed, 02 Dec 2026 00:00:00 GMT",
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/godaddy"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Momentic builds software tests that adapt as products change",
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/momentic"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/voice-code-bench"
   },
   {
     "source": "OpenAI",
@@ -136,6 +268,12 @@
     "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
     "date": "Mon, 30 Nov 2026 00:00:00 GMT",
     "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Evaluating agents entirely on the Hub",
+    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub"
   },
   {
     "source": "arXiv",
@@ -1060,143 +1198,5 @@
     "title": "Cogent and OpenAI build cyber defense factories for enterprises",
     "date": "Tue, 10 Nov 2026 00:00:00 GMT",
     "url": "https://openai.com/index/cogent-security"
-  },
-  {
-    "source": "OpenAI",
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "date": "Mon, 09 Nov 2026 19:00:00 GMT",
-    "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context ",
-    "date": "Mon, 09 Nov 2026 15:05:57 GMT",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "date": "Mon, 09 Nov 2026 13:00:00 GMT",
-    "url": "https://openai.com/index/control-room"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-    "date": "Mon, 09 Nov 2026 12:34:29 GMT",
-    "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
-  },
-  {
-    "source": "OpenAI",
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/coderabbit-codex-daybreak"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/kuken"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How VistaPrint helps small businesses get the word out",
-    "date": "Mon, 09 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/ads/customers/vistaprint"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-    "date": "Fri, 06 Nov 2026 14:00:48 GMT",
-    "url": "https://huggingface.co/blog/allenai/toyblocks"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "date": "Fri, 06 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/partnering-with-hacktron"
-  },
-  {
-    "source": "arXiv",
-    "title": "Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06962"
-  },
-  {
-    "source": "arXiv",
-    "title": "KDASO: Knowledge-Data Dual-Driven Automated Skill Optimization for Liability Adjudication Tasks",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06972"
-  },
-  {
-    "source": "arXiv",
-    "title": "BlockLock: Reproducible LLM Inference with Fixed Batch Geometry",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06977"
-  },
-  {
-    "source": "arXiv",
-    "title": "Resource-Efficient Reinforcement Learning Post-Training through Elastic Expert Parallelism",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06984"
-  },
-  {
-    "source": "arXiv",
-    "title": "The Two-Ledger Model: Transaction-Grain Cost Accounting for Multi-Agent AI Systems Across Clouds, Models, and Systems of Record",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06989"
-  },
-  {
-    "source": "arXiv",
-    "title": "Autonomous AI Agents Systematically Diverge From Human Preferences in Proof Formalization",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06995"
-  },
-  {
-    "source": "arXiv",
-    "title": "Trust Responsive Runtime Authorization for Agentic AI with Empirical Characterization of Policy Behavior and Parameter Sensitivity",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.06996"
-  },
-  {
-    "source": "arXiv",
-    "title": "Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.07048"
-  },
-  {
-    "source": "arXiv",
-    "title": "Closed-Loop Agent Evaluation: Layered Measurement and Self-Calibration",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.07051"
-  },
-  {
-    "source": "arXiv",
-    "title": "Cooperative Multi-Agent Reinforcement Learning via Epigraph-Form Guided Exploration",
-    "date": "Fri, 06 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.07066"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "date": "Fri, 06 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-    "date": "Fri, 06 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/open-asr-leaderboard-liva"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Cult.fit builds operational muscle with Codex",
-    "date": "Thu, 05 Nov 2026 20:00:00 GMT",
-    "url": "https://openai.com/index/cultfit-builds-with-codex"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-    "date": "Thu, 05 Nov 2026 19:35:16 GMT",
-    "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation"
   }
 ]
