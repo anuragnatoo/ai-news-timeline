@@ -1,5 +1,71 @@
 [
   {
+    "source": "arXiv",
+    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04372"
+  },
+  {
+    "source": "arXiv",
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04420"
+  },
+  {
+    "source": "arXiv",
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04441"
+  },
+  {
+    "source": "arXiv",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04464"
+  },
+  {
+    "source": "arXiv",
+    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04470"
+  },
+  {
+    "source": "arXiv",
+    "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04538"
+  },
+  {
+    "source": "arXiv",
+    "title": "Intelligence as a Resource",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04545"
+  },
+  {
+    "source": "arXiv",
+    "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04571"
+  },
+  {
+    "source": "arXiv",
+    "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04583"
+  },
+  {
+    "source": "arXiv",
+    "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.04590"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
     "source": "HuggingFace",
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
     "date": "Thu, 03 Dec 2026 15:55:32 GMT",
@@ -1132,71 +1198,5 @@
     "title": "ChatGPT Plus for veterans and servicemembers",
     "date": "Wed, 11 Nov 2026 08:00:00 GMT",
     "url": "https://openai.com/index/chatgpt-plus-for-veterans"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-    "date": "Wed, 11 Nov 2026 05:01:16 GMT",
-    "url": "https://huggingface.co/blog/qvac/botpsy"
-  },
-  {
-    "source": "OpenAI",
-    "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-    "date": "Wed, 11 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/jiostar-vijay-seshadri"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-    "date": "Wed, 11 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/token-pooling"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Helping caregivers use AI in everyday life",
-    "date": "Tue, 10 Nov 2026 12:00:00 GMT",
-    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Introducing Businesses in ChatGPT",
-    "date": "Tue, 10 Nov 2026 10:00:00 GMT",
-    "url": "https://openai.com/index/introducing-businesses-chatgpt"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Closing the AI guidance gap in education",
-    "date": "Tue, 10 Nov 2026 09:00:00 GMT",
-    "url": "https://openai.com/index/closing-ai-guidance-gap-education"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-    "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/singapore-airlines-travel-work"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "date": "Tue, 10 Nov 2026 07:00:00 GMT",
-    "url": "https://openai.com/index/ai-effect-on-freelance-work"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-    "date": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/hub-gcp-marketplace"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Decision Models in Hugging Face",
-    "date": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/decision"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "date": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/cogent-security"
   }
 ]
