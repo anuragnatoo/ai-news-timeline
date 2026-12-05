@@ -1,5 +1,17 @@
 [
   {
+    "source": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "date": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "url": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+  },
+  {
     "source": "arXiv",
     "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
     "date": "Fri, 04 Dec 2026 00:00:00 -0500",
@@ -64,6 +76,12 @@
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "date": "Fri, 04 Dec 2026 00:00:00 GMT",
     "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
     "source": "HuggingFace",
@@ -1180,23 +1198,5 @@
     "title": "Supporting research on AI and children’s safety",
     "date": "Thu, 12 Nov 2026 00:00:00 GMT",
     "url": "https://openai.com/index/children-first-declaration"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "date": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/3d-lora-finetuning"
-  },
-  {
-    "source": "OpenAI",
-    "title": "ChatGPT Ads increases its market presence in 44 countries",
-    "date": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence"
-  },
-  {
-    "source": "OpenAI",
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "date": "Wed, 11 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/chatgpt-plus-for-veterans"
   }
 ]
