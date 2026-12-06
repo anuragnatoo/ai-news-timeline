@@ -1,6 +1,12 @@
 [
   {
     "source": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
+    "source": "OpenAI",
     "title": "Expanding AI access for California’s public servants",
     "date": "Fri, 04 Dec 2026 16:00:00 GMT",
     "url": "https://openai.com/index/expanding-ai-access-california-government"
@@ -1192,11 +1198,5 @@
     "title": "Gilbert + Tobin rethinks the business of law with AI",
     "date": "Thu, 12 Nov 2026 00:00:00 GMT",
     "url": "https://openai.com/index/gilbert-tobin-sam-nickless"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Supporting research on AI and children’s safety",
-    "date": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/children-first-declaration"
   }
 ]
