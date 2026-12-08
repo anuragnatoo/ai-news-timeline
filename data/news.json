@@ -1,5 +1,17 @@
 [
   {
+    "source": "HuggingFace",
+    "title": "Post-quantum SSH on the Hub",
+    "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/ssh-post-quantum"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Harness Adapters for All, Now!",
+    "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all"
+  },
+  {
     "source": "OpenAI",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "date": "Sat, 05 Dec 2026 09:00:00 GMT",
@@ -1186,17 +1198,5 @@
     "title": "Gondola doubles revenue as its team builds more with Codex",
     "date": "Thu, 12 Nov 2026 12:00:00 GMT",
     "url": "https://openai.com/business/customer-stories/gondola"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "date": "Thu, 12 Nov 2026 09:30:00 GMT",
-    "url": "https://openai.com/business/customer-stories/holidays-extras-codex"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "date": "Thu, 12 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/gilbert-tobin-sam-nickless"
   }
 ]
