@@ -1,5 +1,89 @@
 [
   {
+    "source": "arXiv",
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11759"
+  },
+  {
+    "source": "arXiv",
+    "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11765"
+  },
+  {
+    "source": "arXiv",
+    "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11766"
+  },
+  {
+    "source": "arXiv",
+    "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11771"
+  },
+  {
+    "source": "arXiv",
+    "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11820"
+  },
+  {
+    "source": "arXiv",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11826"
+  },
+  {
+    "source": "arXiv",
+    "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11856"
+  },
+  {
+    "source": "arXiv",
+    "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.11870"
+  },
+  {
+    "source": "arXiv",
+    "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2508.19308"
+  },
+  {
+    "source": "arXiv",
+    "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+    "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.02142"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "date": "Tue, 08 Dec 2026 20:06:21 GMT",
+    "url": "https://huggingface.co/blog/allenai/specter3"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "date": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "date": "Tue, 08 Dec 2026 05:00:00 GMT",
+    "url": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  {
     "source": "HuggingFace",
     "title": "Post-quantum SSH on the Hub",
     "date": "Tue, 08 Dec 2026 00:00:00 GMT",
@@ -1114,89 +1198,5 @@
     "title": "When Should Semantic Priors Enter Partially-Identified Causal Discovery?",
     "date": "Sat, 14 Nov 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.14736"
-  },
-  {
-    "source": "arXiv",
-    "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
-    "date": "Sat, 14 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.14765"
-  },
-  {
-    "source": "arXiv",
-    "title": "Rational Use of Time for Social Coordination in Humans and AI",
-    "date": "Sat, 14 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.14766"
-  },
-  {
-    "source": "arXiv",
-    "title": "Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation",
-    "date": "Sat, 14 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.14769"
-  },
-  {
-    "source": "arXiv",
-    "title": "Robust Task-Aware State Estimation from Pre-trained Perception",
-    "date": "Sat, 14 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.14781"
-  },
-  {
-    "source": "arXiv",
-    "title": "When Is Proof-Step Verification Worth Its Cost? Operating Requirements of Certify-or-Decline Verification for Open-Weight Mathematical Reasoning",
-    "date": "Sat, 14 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.14794"
-  },
-  {
-    "source": "arXiv",
-    "title": "GenPFN: An In-Context Tabular Foundation Model Approach for Augmenting Small Datasets in Engineering",
-    "date": "Sat, 14 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.14804"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-    "date": "Fri, 13 Nov 2026 18:00:39 GMT",
-    "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "XYBench: Helping with the problem behind the question",
-    "date": "Fri, 13 Nov 2026 17:02:35 GMT",
-    "url": "https://huggingface.co/blog/allenai/xybench"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Introducing ChatGPT Wallet",
-    "date": "Fri, 13 Nov 2026 15:00:00 GMT",
-    "url": "https://openai.com/index/introducing-chatgpt-wallet"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-    "date": "Fri, 13 Nov 2026 14:05:22 GMT",
-    "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "date": "Fri, 13 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/shield"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "date": "Thu, 12 Nov 2026 20:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/amplitude"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "date": "Thu, 12 Nov 2026 19:07:35 GMT",
-    "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "date": "Thu, 12 Nov 2026 12:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/gondola"
   }
 ]
