@@ -1,5 +1,11 @@
 [
   {
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
     "source": "arXiv",
     "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
     "date": "Fri, 11 Dec 2026 00:00:00 -0500",
@@ -64,6 +70,18 @@
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "date": "Fri, 11 Dec 2026 00:00:00 GMT",
     "url": "https://huggingface.co/blog/hf-s3ream"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/training-swarms-part-2"
   },
   {
     "source": "HuggingFace",
@@ -1180,23 +1198,5 @@
     "title": "The Silent Consensus",
     "date": "Wed, 18 Nov 2026 10:00:00 GMT",
     "url": "https://openai.com/index/the-silent-consensus"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Research acceleration: The jagged frontier",
-    "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Inside the Codex sandbox",
-    "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/inside-the-codex-sandbox"
   }
 ]
