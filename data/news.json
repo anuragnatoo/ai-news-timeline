@@ -1,5 +1,65 @@
 [
   {
+    "source": "arXiv",
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17398"
+  },
+  {
+    "source": "arXiv",
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17405"
+  },
+  {
+    "source": "arXiv",
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17422"
+  },
+  {
+    "source": "arXiv",
+    "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17425"
+  },
+  {
+    "source": "arXiv",
+    "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17446"
+  },
+  {
+    "source": "arXiv",
+    "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17451"
+  },
+  {
+    "source": "arXiv",
+    "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17452"
+  },
+  {
+    "source": "arXiv",
+    "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17453"
+  },
+  {
+    "source": "arXiv",
+    "title": "When Should Agents Build Reusable Tools?",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17463"
+  },
+  {
+    "source": "arXiv",
+    "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+    "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.17495"
+  },
+  {
     "source": "OpenAI",
     "title": "Introducing GPT‑6.3 Astra",
     "date": "Fri, 11 Dec 2026 19:00:00 GMT",
@@ -1138,65 +1198,5 @@
     "title": "MedGuardBench: A Patient-Oriented Benchmark for Personalized Guardrail Development",
     "date": "Thu, 19 Nov 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.22069"
-  },
-  {
-    "source": "arXiv",
-    "title": "Can You Undo It? Reversibility Classes for AI Agent Actions",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22075"
-  },
-  {
-    "source": "arXiv",
-    "title": "When Lower Harm Misleads: Auditing Concept Corrections",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22084"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Deploying Daybreak Red",
-    "date": "Thu, 19 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red"
-  },
-  {
-    "source": "OpenAI",
-    "title": "See PR scans in action",
-    "date": "Thu, 19 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/learn/pr-scans-demo"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Explore the Codex Security Plugin",
-    "date": "Thu, 19 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Get started with Daybreak Blue",
-    "date": "Thu, 19 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "date": "Wed, 18 Nov 2026 19:54:56 GMT",
-    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Why your fine-tuning job takes longer than the FLOPs say",
-    "date": "Wed, 18 Nov 2026 18:53:43 GMT",
-    "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-    "date": "Wed, 18 Nov 2026 15:00:23 GMT",
-    "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse"
-  },
-  {
-    "source": "OpenAI",
-    "title": "The Silent Consensus",
-    "date": "Wed, 18 Nov 2026 10:00:00 GMT",
-    "url": "https://openai.com/index/the-silent-consensus"
   }
 ]
