@@ -1,5 +1,125 @@
 [
   {
+    "source": "HuggingFace",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "date": "Tue, 15 Dec 2026 15:47:52 GMT",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "date": "Tue, 15 Dec 2026 15:13:08 GMT",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+  },
+  {
+    "source": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "date": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
+    "source": "arXiv",
+    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19048"
+  },
+  {
+    "source": "arXiv",
+    "title": "The Last Mile of Model Safety: Targeted Model Repair",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19057"
+  },
+  {
+    "source": "arXiv",
+    "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19067"
+  },
+  {
+    "source": "arXiv",
+    "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19157"
+  },
+  {
+    "source": "arXiv",
+    "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19200"
+  },
+  {
+    "source": "arXiv",
+    "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19215"
+  },
+  {
+    "source": "arXiv",
+    "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19228"
+  },
+  {
+    "source": "arXiv",
+    "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19234"
+  },
+  {
+    "source": "arXiv",
+    "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19275"
+  },
+  {
+    "source": "arXiv",
+    "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+    "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.19276"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/diffusersjs"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/phonon-small"
+  },
+  {
+    "source": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "date": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "url": "https://openai.com/index/norad-tracks-santa-2026"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Meet Skydive",
+    "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/meet-skydive"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Is insurance the answer?",
+    "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/is-insurance-the-answer"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "date": "Mon, 14 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/preserving-human-understanding"
+  },
+  {
     "source": "arXiv",
     "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
     "date": "Mon, 14 Dec 2026 00:00:00 -0500",
@@ -58,6 +178,24 @@
     "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
     "date": "Mon, 14 Dec 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2612.17495"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How teams across MIXI build software with Codex",
+    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/mixi-codex"
+  },
+  {
+    "source": "OpenAI",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
   },
   {
     "source": "OpenAI",
@@ -1060,143 +1198,5 @@
     "title": "Diagnostic Accuracy and Navigation Behavior of Vision-Language Model Agents Reading Emergency CT and MRI Examinations",
     "date": "Fri, 20 Nov 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.23480"
-  },
-  {
-    "source": "arXiv",
-    "title": "SpecLook: Speculating Where to Look for Fast and Reliable Agentic MLLMs",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23483"
-  },
-  {
-    "source": "arXiv",
-    "title": "BOS Summary: The First Token Matters",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23508"
-  },
-  {
-    "source": "arXiv",
-    "title": "GRAFT: Execution-Guided Genetic Recombination for Agent Design",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23509"
-  },
-  {
-    "source": "arXiv",
-    "title": "BeFit: Shifting Complexity from Weights to Bernstein Activations for Resource-Constrained Sensing",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23520"
-  },
-  {
-    "source": "arXiv",
-    "title": "FACET - Facet Aware Contrastive Embeddings for Traits- Big Five Estimation from Life Narratives",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23560"
-  },
-  {
-    "source": "arXiv",
-    "title": "LProp: Propagating Latent Uncertainty through Evidence-Conditioned Belief Revision in LLM Agents",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23564"
-  },
-  {
-    "source": "arXiv",
-    "title": "Receiver-Conditioned Clarification for Multi-Agent Food Assistance",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23572"
-  },
-  {
-    "source": "arXiv",
-    "title": "ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23588"
-  },
-  {
-    "source": "arXiv",
-    "title": "RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23611"
-  },
-  {
-    "source": "arXiv",
-    "title": "Searching the Pareto Front: Multi-Objective Retrieval for Heterogeneous Scientific Modalities",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23639"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/hebbia"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/introducing-medchembench"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/inkling2mini"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/harness-adapters-at-scale"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
-  },
-  {
-    "source": "arXiv",
-    "title": "WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.21978"
-  },
-  {
-    "source": "arXiv",
-    "title": "KV-LTM: Persistent Per-Session KV Caches as Long-Term Memory for Personal Assistants",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.21998"
-  },
-  {
-    "source": "arXiv",
-    "title": "On Formal Counterfactual Explanations",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22010"
-  },
-  {
-    "source": "arXiv",
-    "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22017"
-  },
-  {
-    "source": "arXiv",
-    "title": "What Does an Agent Need? Bundle-Aware Agent Resource Composition",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22030"
-  },
-  {
-    "source": "arXiv",
-    "title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22033"
-  },
-  {
-    "source": "arXiv",
-    "title": "A Hybrid Exact-Heuristic Solver for the Integrated Passenger and Parcel Transportation Problem",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22043"
-  },
-  {
-    "source": "arXiv",
-    "title": "MedGuardBench: A Patient-Oriented Benchmark for Personalized Guardrail Development",
-    "date": "Thu, 19 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.22069"
   }
 ]
