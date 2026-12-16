@@ -1,5 +1,89 @@
 [
   {
+    "source": "arXiv",
+    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.22966"
+  },
+  {
+    "source": "arXiv",
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.22969"
+  },
+  {
+    "source": "arXiv",
+    "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.22981"
+  },
+  {
+    "source": "arXiv",
+    "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.22994"
+  },
+  {
+    "source": "arXiv",
+    "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.22997"
+  },
+  {
+    "source": "arXiv",
+    "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23011"
+  },
+  {
+    "source": "arXiv",
+    "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23020"
+  },
+  {
+    "source": "arXiv",
+    "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23041"
+  },
+  {
+    "source": "arXiv",
+    "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23085"
+  },
+  {
+    "source": "arXiv",
+    "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23123"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "date": "Tue, 15 Dec 2026 18:00:53 GMT",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  {
+    "source": "OpenAI",
+    "title": "The judgement bubble",
+    "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
     "source": "HuggingFace",
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
     "date": "Tue, 15 Dec 2026 15:47:52 GMT",
@@ -1114,89 +1198,5 @@
     "title": "Connected intelligence for in-house legal",
     "date": "Mon, 23 Nov 2026 08:00:00 GMT",
     "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "How to build and maintain an agentic evaluation",
-    "date": "Mon, 23 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/agentic-evals"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Perplexity and Intelligence",
-    "date": "Sun, 22 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/perplexity-and-intelligence"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Combatting adversarial distillation",
-    "date": "Fri, 20 Nov 2026 10:00:00 GMT",
-    "url": "https://openai.com/index/combatting-adversarial-distillation"
-  },
-  {
-    "source": "arXiv",
-    "title": "Human-AI Mutualism Is Unstable under Capability Asymmetry",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23322"
-  },
-  {
-    "source": "arXiv",
-    "title": "Training Language Models for Introspective Oversight",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23365"
-  },
-  {
-    "source": "arXiv",
-    "title": "Where the Tokens Go: Heat, Entropy and Error in Agentic Coding",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23375"
-  },
-  {
-    "source": "arXiv",
-    "title": "HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23398"
-  },
-  {
-    "source": "arXiv",
-    "title": "RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23410"
-  },
-  {
-    "source": "arXiv",
-    "title": "Why Sub-4-Bit Vision CNNs Collapse and Where Mixed-Precision Recovery Stops",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23445"
-  },
-  {
-    "source": "arXiv",
-    "title": "LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23454"
-  },
-  {
-    "source": "arXiv",
-    "title": "VeriMath: Human-in-the-Loop Generation and Verification of Curriculum-Aligned Mathematics Assessment Items",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23456"
-  },
-  {
-    "source": "arXiv",
-    "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23476"
-  },
-  {
-    "source": "arXiv",
-    "title": "Diagnostic Accuracy and Navigation Behavior of Vision-Language Model Agents Reading Emergency CT and MRI Examinations",
-    "date": "Fri, 20 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.23480"
   }
 ]
