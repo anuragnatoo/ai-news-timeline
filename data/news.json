@@ -1,5 +1,11 @@
 [
   {
+    "source": "HuggingFace",
+    "title": "Hugging Face Memo Series",
+    "date": "Wed, 16 Dec 2026 12:20:44 GMT",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+  },
+  {
     "source": "arXiv",
     "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
     "date": "Wed, 16 Dec 2026 00:00:00 -0500",
@@ -60,10 +66,82 @@
     "url": "https://arxiv.org/abs/2612.23123"
   },
   {
+    "source": "arXiv",
+    "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23208"
+  },
+  {
+    "source": "arXiv",
+    "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23274"
+  },
+  {
+    "source": "arXiv",
+    "title": "Tractability of Multi-Scale Mereological Relations",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23278"
+  },
+  {
+    "source": "arXiv",
+    "title": "Forecasting AI Adoption Across U.S. States",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23309"
+  },
+  {
+    "source": "arXiv",
+    "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23324"
+  },
+  {
+    "source": "arXiv",
+    "title": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23330"
+  },
+  {
+    "source": "arXiv",
+    "title": "Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23360"
+  },
+  {
+    "source": "arXiv",
+    "title": "Non-Deterministic Planning with Axioms",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23362"
+  },
+  {
+    "source": "arXiv",
+    "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23378"
+  },
+  {
+    "source": "arXiv",
+    "title": "From expert elicitation to computable scientific context for connected laboratories",
+    "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.23398"
+  },
+  {
     "source": "OpenAI",
     "title": "How Deutsche Telekom turns conversation into connection",
     "date": "Wed, 16 Dec 2026 00:00:00 GMT",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release"
   },
   {
     "source": "HuggingFace",
@@ -1120,83 +1198,5 @@
     "title": "SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents",
     "date": "Thu, 26 Nov 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.31475"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "date": "Thu, 26 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/training-swarms"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Where scientists draw the line on AI agents",
-    "date": "Wed, 25 Nov 2026 18:52:55 GMT",
-    "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "An Indic Voice Agent with CUGA",
-    "date": "Wed, 25 Nov 2026 10:22:09 GMT",
-    "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "date": "Wed, 25 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-    "date": "Tue, 24 Nov 2026 16:34:13 GMT",
-    "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
-  },
-  {
-    "source": "OpenAI",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "date": "Tue, 24 Nov 2026 13:00:00 GMT",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Searching for distant planets with Astra",
-    "date": "Tue, 24 Nov 2026 11:00:00 GMT",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Intentful uses dots to make more time for growth",
-    "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/intentful-dots"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/ifood"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
-  },
-  {
-    "source": "OpenAI",
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "date": "Mon, 23 Nov 2026 21:20:00 GMT",
-    "url": "https://openai.com/index/introducing-shirudo"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "date": "Mon, 23 Nov 2026 17:20:37 GMT",
-    "url": "https://huggingface.co/blog/allenai/robotrack"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Connected intelligence for in-house legal",
-    "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
   }
 ]
