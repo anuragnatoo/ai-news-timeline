@@ -1,5 +1,119 @@
 [
   {
+    "source": "OpenAI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "date": "Fri, 18 Dec 2026 11:30:00 GMT",
+    "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+  },
+  {
+    "source": "arXiv",
+    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27260"
+  },
+  {
+    "source": "arXiv",
+    "title": "Reliable Activation Steering under Sampling",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27282"
+  },
+  {
+    "source": "arXiv",
+    "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27320"
+  },
+  {
+    "source": "arXiv",
+    "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27331"
+  },
+  {
+    "source": "arXiv",
+    "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27408"
+  },
+  {
+    "source": "arXiv",
+    "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27429"
+  },
+  {
+    "source": "arXiv",
+    "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27533"
+  },
+  {
+    "source": "arXiv",
+    "title": "acumen: optimizing package-specific agentic skills",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27552"
+  },
+  {
+    "source": "arXiv",
+    "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27557"
+  },
+  {
+    "source": "arXiv",
+    "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+    "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.27575"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/qodo"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Market beyond your means",
+    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/market-beyond-your-means"
+  },
+  {
+    "source": "OpenAI",
+    "title": "From better models to faster inference with Etched",
+    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/faster-inference-with-etched"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+  },
+  {
     "source": "HuggingFace",
     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
     "date": "Thu, 17 Dec 2026 22:51:03 GMT",
@@ -1084,119 +1198,5 @@
     "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
     "date": "Tue, 01 Dec 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2611.35160"
-  },
-  {
-    "source": "arXiv",
-    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35183"
-  },
-  {
-    "source": "arXiv",
-    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35187"
-  },
-  {
-    "source": "arXiv",
-    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35233"
-  },
-  {
-    "source": "arXiv",
-    "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35247"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "date": "Mon, 30 Nov 2026 22:15:02 GMT",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "date": "Mon, 30 Nov 2026 16:17:39 GMT",
-    "url": "https://huggingface.co/blog/allenai/olmicro"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "date": "Mon, 30 Nov 2026 15:10:01 GMT",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "date": "Mon, 30 Nov 2026 13:56:10 GMT",
-    "url": "https://huggingface.co/blog/nvidia/autofa"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Edge AI in wonderland",
-    "date": "Mon, 30 Nov 2026 11:16:32 GMT",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/netomi-2026"
-  },
-  {
-    "source": "OpenAI",
-    "title": "People must remain in control of the future",
-    "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Evaluating agents entirely on the Hub",
-    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/agent-evals-on-the-hub"
-  },
-  {
-    "source": "arXiv",
-    "title": "Context Scaling: A New Frontier of AI Scaling",
-    "date": "Fri, 27 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.33160"
-  },
-  {
-    "source": "arXiv",
-    "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-    "date": "Fri, 27 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.33161"
-  },
-  {
-    "source": "arXiv",
-    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-    "date": "Fri, 27 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.33165"
-  },
-  {
-    "source": "arXiv",
-    "title": "General-Purpose Decision Models for AI Configuration Tuning",
-    "date": "Fri, 27 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.33190"
-  },
-  {
-    "source": "arXiv",
-    "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-    "date": "Fri, 27 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.33263"
-  },
-  {
-    "source": "arXiv",
-    "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-    "date": "Fri, 27 Nov 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.33303"
   }
 ]
