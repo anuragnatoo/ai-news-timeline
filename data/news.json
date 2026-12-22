@@ -1,5 +1,107 @@
 [
   {
+    "source": "HuggingFace",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+    "source": "HuggingFace",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "date": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "url": "https://openai.com/index/voyager"
+  },
+  {
+    "source": "OpenAI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "date": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "url": "https://openai.com/index/gpt-ada-physics"
+  },
+  {
+    "source": "OpenAI",
+    "title": "The next generation of game development",
+    "date": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "url": "https://openai.com/index/next-generation-game-development"
+  },
+  {
+    "source": "arXiv",
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29581"
+  },
+  {
+    "source": "arXiv",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29645"
+  },
+  {
+    "source": "arXiv",
+    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29654"
+  },
+  {
+    "source": "arXiv",
+    "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29685"
+  },
+  {
+    "source": "arXiv",
+    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29693"
+  },
+  {
+    "source": "arXiv",
+    "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29697"
+  },
+  {
+    "source": "arXiv",
+    "title": "Encoding Move Recommendations using Hanabi Hints",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29698"
+  },
+  {
+    "source": "arXiv",
+    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29743"
+  },
+  {
+    "source": "arXiv",
+    "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29747"
+  },
+  {
+    "source": "arXiv",
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.29759"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
     "source": "OpenAI",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "date": "Fri, 18 Dec 2026 11:30:00 GMT",
@@ -780,6 +882,12 @@
     "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
   },
   {
+    "source": "OpenAI",
+    "title": "Firmware Vulnerability Research With Codex",
+    "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
+  },
+  {
     "source": "HuggingFace",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "date": "Wed, 09 Dec 2026 19:14:53 GMT",
@@ -1090,113 +1198,5 @@
     "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
     "date": "Thu, 03 Dec 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2612.02743"
-  },
-  {
-    "source": "OpenAI",
-    "title": "The demand for frontier intelligence",
-    "date": "Wed, 02 Dec 2026 20:00:00 GMT",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "date": "Wed, 02 Dec 2026 20:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "date": "Wed, 02 Dec 2026 15:59:23 GMT",
-    "url": "https://huggingface.co/blog/allenai/molmoweb2"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "date": "Wed, 02 Dec 2026 15:06:47 GMT",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "date": "Wed, 02 Dec 2026 08:00:00 GMT",
-    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-  },
-  {
-    "source": "OpenAI",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "date": "Wed, 02 Dec 2026 01:05:00 GMT",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Bringing dots to more people in ChatGPT",
-    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/godaddy"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Momentic builds software tests that adapt as products change",
-    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/momentic"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/voice-code-bench"
-  },
-  {
-    "source": "OpenAI",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "date": "Tue, 01 Dec 2026 16:30:00 GMT",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "date": "Tue, 01 Dec 2026 15:50:26 GMT",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-  },
-  {
-    "source": "arXiv",
-    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35062"
-  },
-  {
-    "source": "arXiv",
-    "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35069"
-  },
-  {
-    "source": "arXiv",
-    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35150"
-  },
-  {
-    "source": "arXiv",
-    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35156"
-  },
-  {
-    "source": "arXiv",
-    "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35158"
-  },
-  {
-    "source": "arXiv",
-    "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-    "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2611.35160"
   }
 ]
