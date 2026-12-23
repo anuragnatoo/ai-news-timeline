@@ -1,5 +1,83 @@
 [
   {
+    "source": "OpenAI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+    "source": "OpenAI",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "date": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/openai-safety-cases-update"
+  },
+  {
+    "source": "arXiv",
+    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31364"
+  },
+  {
+    "source": "arXiv",
+    "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31382"
+  },
+  {
+    "source": "arXiv",
+    "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31455"
+  },
+  {
+    "source": "arXiv",
+    "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31466"
+  },
+  {
+    "source": "arXiv",
+    "title": "Directed open-endedness: a framework for inhabitable stories",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31511"
+  },
+  {
+    "source": "arXiv",
+    "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31537"
+  },
+  {
+    "source": "arXiv",
+    "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31555"
+  },
+  {
+    "source": "arXiv",
+    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31562"
+  },
+  {
+    "source": "arXiv",
+    "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31608"
+  },
+  {
+    "source": "arXiv",
+    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.31618"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Opening an OpenAI Office in Canada",
+    "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  {
     "source": "HuggingFace",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "date": "Mon, 21 Dec 2026 18:12:39 GMT",
@@ -1120,83 +1198,5 @@
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "date": "Thu, 03 Dec 2026 14:00:00 GMT",
     "url": "https://openai.com/business/customer-stories/intuit"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How we measure alignment",
-    "date": "Thu, 03 Dec 2026 12:00:00 GMT",
-    "url": "https://openai.com/index/how-we-measure-alignment"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/pillsbury"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "date": "Thu, 03 Dec 2026 05:01:31 GMT",
-    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-  },
-  {
-    "source": "arXiv",
-    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02471"
-  },
-  {
-    "source": "arXiv",
-    "title": "A possible path towards intelligence",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02533"
-  },
-  {
-    "source": "arXiv",
-    "title": "Language models as blind estimators of real-world health data",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02538"
-  },
-  {
-    "source": "arXiv",
-    "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02543"
-  },
-  {
-    "source": "arXiv",
-    "title": "Multimodal AI Detection In Two Words",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02621"
-  },
-  {
-    "source": "arXiv",
-    "title": "Detecting Abliteration as a Projection of the Base Weights",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02704"
-  },
-  {
-    "source": "arXiv",
-    "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02712"
-  },
-  {
-    "source": "arXiv",
-    "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02720"
-  },
-  {
-    "source": "arXiv",
-    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02741"
-  },
-  {
-    "source": "arXiv",
-    "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
-    "date": "Thu, 03 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.02743"
   }
 ]
