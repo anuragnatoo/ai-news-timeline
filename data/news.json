@@ -1,5 +1,65 @@
 [
   {
+    "source": "arXiv",
+    "title": "(Why) Are AI Models Dishonest?",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37768"
+  },
+  {
+    "source": "arXiv",
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37838"
+  },
+  {
+    "source": "arXiv",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37840"
+  },
+  {
+    "source": "arXiv",
+    "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37875"
+  },
+  {
+    "source": "arXiv",
+    "title": "Rethinking Abstraction in AI",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37879"
+  },
+  {
+    "source": "arXiv",
+    "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37882"
+  },
+  {
+    "source": "arXiv",
+    "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37899"
+  },
+  {
+    "source": "arXiv",
+    "title": "Reveal Policies in Diffusion Language Models",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37904"
+  },
+  {
+    "source": "arXiv",
+    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37911"
+  },
+  {
+    "source": "arXiv",
+    "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "url": "https://arxiv.org/abs/2612.37956"
+  },
+  {
     "source": "OpenAI",
     "title": "Animating worlds",
     "date": "Wed, 23 Dec 2026 00:00:00 GMT",
@@ -1138,65 +1198,5 @@
     "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
     "date": "Fri, 04 Dec 2026 00:00:00 -0500",
     "url": "https://arxiv.org/abs/2612.04420"
-  },
-  {
-    "source": "arXiv",
-    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04441"
-  },
-  {
-    "source": "arXiv",
-    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04464"
-  },
-  {
-    "source": "arXiv",
-    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04470"
-  },
-  {
-    "source": "arXiv",
-    "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04538"
-  },
-  {
-    "source": "arXiv",
-    "title": "Intelligence as a Resource",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04545"
-  },
-  {
-    "source": "arXiv",
-    "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04571"
-  },
-  {
-    "source": "arXiv",
-    "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04583"
-  },
-  {
-    "source": "arXiv",
-    "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
-    "date": "Fri, 04 Dec 2026 00:00:00 -0500",
-    "url": "https://arxiv.org/abs/2612.04590"
-  },
-  {
-    "source": "HuggingFace",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-    "url": "https://huggingface.co/blog/qwen4"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   }
 ]
